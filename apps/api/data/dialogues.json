@@ -1,0 +1,591 @@
+{
+  "speakers": {
+    "tux": "Tux",
+    "player": "Utilisateur"
+  },
+  "mascot": {
+    "name": "Tux",
+    "roomId": "hall",
+    "position": {
+      "x": 3,
+      "z": 9
+    },
+    "facing": "S"
+  },
+  "sequence": [
+    "intro",
+    "destruction"
+  ],
+  "afterDestruction": "destructionActive",
+  "replay": "replay",
+  "anecdote": "anecdote",
+  "dialogues": {
+    "intro": {
+      "lines": [
+        {
+          "speaker": "tux",
+          "text": "Salut ! Qu'est-ce que tu fais ici ?"
+        },
+        {
+          "speaker": "player",
+          "text": "Je visite le musée, mais il y a certaines œuvres et innovations que je ne comprends pas."
+        },
+        {
+          "speaker": "tux",
+          "text": "Ohhh, je vois ! Je peux te donner des informations supplémentaires sur les œuvres et les innovations du musée."
+        },
+        {
+          "speaker": "player",
+          "text": "Ah, merci, c'est gentil de ta part !"
+        },
+        {
+          "speaker": "tux",
+          "text": "Tu n'as qu'à cliquer sur une œuvre ou une innovation pour en savoir plus."
+        },
+        {
+          "speaker": "tux",
+          "text": "Et surtout… pense à revenir me parler ! *clin d'œil*"
+        }
+      ],
+      "unlock": "anecdotes"
+    },
+    "destruction": {
+      "lines": [
+        {
+          "speaker": "tux",
+          "text": "Ah, te revoilà ! J'ai plusieurs choses à te dire."
+        },
+        {
+          "speaker": "tux",
+          "text": "Savais-tu que ce musée est en fait une réplique ? Le vrai musée est actuellement fermé au public."
+        },
+        {
+          "speaker": "tux",
+          "text": "Personnellement, je trouve que cette réplique ne mérite pas d'exister…"
+        },
+        {
+          "speaker": "tux",
+          "text": "Et si on la faisait disparaître, toi et moi ?"
+        }
+      ],
+      "choices": [
+        {
+          "label": "Suivre l'idée de la mascotte",
+          "action": "destruction"
+        },
+        {
+          "label": "À plus tard",
+          "action": "close"
+        }
+      ]
+    },
+    "destructionActive": {
+      "lines": [
+        {
+          "speaker": "tux",
+          "text": "Qu'est-ce que tu fais là ? Le chrono tourne ! Vise une œuvre et appuie sur F (ou clic gauche) !"
+        },
+        {
+          "speaker": "tux",
+          "text": "Astuce : un seul missile au milieu de plusieurs œuvres, et c'est le combo assuré. *se frotte les ailes*"
+        }
+      ]
+    },
+    "anecdote": {
+      "lines": [
+        {
+          "speaker": "tux",
+          "text": "Tu m'as appelé ? « {title} », excellent choix !"
+        },
+        {
+          "speaker": "player",
+          "text": "Tu as une anecdote là-dessus ?"
+        },
+        {
+          "speaker": "tux",
+          "text": "{anecdote}"
+        },
+        {
+          "speaker": "player",
+          "text": "Incroyable, merci Tux !"
+        },
+        {
+          "speaker": "tux",
+          "text": "Avec plaisir ! Je retourne à mon poste. Appelle-moi quand tu veux."
+        }
+      ]
+    },
+    "replay": {
+      "lines": [
+        {
+          "speaker": "tux",
+          "text": "Te revoilà ! Alors, ce musée tient toujours debout ?"
+        },
+        {
+          "speaker": "tux",
+          "text": "Ça te dirait de te défouler à nouveau et de tout casser ? Soixante secondes, comme la dernière fois."
+        }
+      ],
+      "choices": [
+        {
+          "label": "Tout casser !",
+          "action": "replay"
+        },
+        {
+          "label": "Pas maintenant",
+          "action": "close"
+        }
+      ]
+    }
+  },
+  "anecdotes": {
+    "hall-internet": "Le tout premier message envoyé sur l'ancêtre d'Internet, en 1969, devait être « LOGIN »… mais le système a planté après deux lettres. Le premier mot d'Internet, c'est donc « LO » !",
+    "hall-iss": "L'ISS file à environ 28 000 km/h. Ses occupants voient à peu près seize levers de soleil par jour !",
+    "hall-genome": "Le génome humain « complet » de 2003 avait encore environ 8 % de trous ! Il a fallu attendre 2022 et le consortium T2T pour lire les tout derniers morceaux.",
+    "sante-ips": "Shinya Yamanaka a montré qu'il suffit de quatre gènes pour faire redevenir « jeune » une cellule adulte. Prix Nobel en 2012, six ans seulement après sa découverte !",
+    "sante-crispr": "À l'origine, CRISPR est un système immunitaire de bactéries : elles gardent des bouts d'ADN de virus pour les reconnaître et les découper. Emmanuelle Charpentier et Jennifer Doudna ont reçu le Nobel de chimie en 2020.",
+    "sante-hepc": "Avant ces nouveaux antiviraux, le traitement pouvait durer un an, avec beaucoup d'effets secondaires. Aujourd'hui, 8 à 12 semaines de comprimés guérissent plus de 95 % des patients.",
+    "sante-cart": "Emily Whitehead, 6 ans, a été la première enfant soignée par CAR-T, en 2012. Plus de dix ans après, elle est toujours en rémission !",
+    "sante-arnm": "Katalin Karikó a travaillé des décennies sur l'ARN messager sans que grand monde n'y croie. Elle a reçu le prix Nobel de médecine en 2023, avec Drew Weissman.",
+    "sante-palu": "Le vaccin RTS,S a demandé plus de trente ans de recherche ! Le paludisme est l'une des plus vieilles maladies connues de l'humanité.",
+    "sante-ebola": "Ce vaccin utilise un virus inoffensif pour l'humain, « déguisé » avec une protéine d'Ebola. Il a été testé en pleine épidémie, en Guinée, en 2015.",
+    "sante-carmat": "Le nom Carmat vient de Carpentier, le chirurgien Alain Carpentier, et de Matra, l'entreprise d'aéronautique qui a apporté ses ingénieurs !",
+    "sante-lenacapavir": "La revue Science l'a élu « percée de l'année » 2024 : dans un grand essai en Afrique, aucune des femmes ayant reçu les injections n'a été infectée !",
+    "espace-higgs": "Peter Higgs a prédit ce boson en 1964 et a attendu 48 ans pour le voir découvert. Il n'avait pas de téléphone portable : il a appris son prix Nobel par une ancienne voisine, dans la rue !",
+    "espace-ligo": "Les ondes captées en 2015 venaient de deux trous noirs qui ont fusionné il y a environ 1,3 milliard d'années. LIGO a mesuré une déformation plus petite qu'un millième de proton !",
+    "espace-jwst": "Le miroir de James Webb est recouvert d'or : environ 48 grammes en tout, le poids d'une balle de golf ! Son pare-soleil a la taille d'un court de tennis.",
+    "espace-curiosity": "Pour son premier anniversaire sur Mars, en 2013, Curiosity s'est chanté « Joyeux anniversaire » en faisant vibrer un de ses instruments. Le premier concert sur une autre planète !",
+    "espace-rosetta": "En se posant, Philae a rebondi plusieurs fois : le premier rebond a duré près de deux heures, tellement la gravité de la comète est faible !",
+    "espace-m87": "Pour photographier ce trou noir, on a relié huit radiotélescopes du monde entier, comme un télescope grand comme la Terre. Il y avait tant de données qu'on les a transportées en disques durs, par avion !",
+    "espace-falcon": "Le premier étage de Falcon 9 redescend se poser debout, sur la terre ferme ou sur une barge en pleine mer. Certains ont déjà volé plus de vingt fois !",
+    "espace-pluton": "Une partie des cendres de Clyde Tombaugh, l'astronome qui a découvert Pluton en 1930, voyage à bord de New Horizons !",
+    "espace-ingenuity": "Ingenuity emportait un petit morceau du tissu de l'avion des frères Wright de 1903 ! Prévu pour cinq vols, il en a fait 72.",
+    "energie-paris": "Le 22 avril 2016, 175 pays ont signé l'accord de Paris le même jour à New York : un record pour un traité international !",
+    "energie-nif": "En décembre 2022, le NIF a produit plus d'énergie de fusion qu'il n'en avait envoyé dans la cible : 3,15 mégajoules contre 2,05 ! Ses 192 lasers visent une bille plus petite qu'un grain de poivre.",
+    "energie-solaire": "Le prix des panneaux solaires a été divisé par plus de dix en une dizaine d'années. En 2020, l'Agence internationale de l'énergie parlait de l'électricité « la moins chère de l'histoire » dans les meilleurs sites.",
+    "energie-tesla": "Le premier modèle de Tesla était une sportive construite sur un châssis de Lotus. Et en 2018, une Tesla a même été envoyée dans l'espace, avec un mannequin en scaphandre au volant !",
+    "energie-eolien": "Les pales des plus grandes éoliennes en mer dépassent 100 mètres. Un seul tour de rotor peut alimenter une maison pendant environ deux jours !",
+    "energie-ozone": "Le protocole de Montréal est le premier traité de l'ONU ratifié par tous les pays du monde. Le trou au-dessus de l'Antarctique devrait se refermer vers 2066.",
+    "energie-sodium": "Le sodium, on en a partout : c'est un des composants du sel de cuisine ! Pas besoin de lithium, plus rare et concentré dans quelques pays.",
+    "num-alexnet": "AlexNet a été entraîné sur deux simples cartes graphiques de jeu vidéo… dans la chambre d'Alex Krizhevsky, chez ses parents !",
+    "num-iphone": "Lors de la présentation de 2007, l'iPhone n'était pas fini : Steve Jobs suivait un « chemin doré », un ordre de démonstration précis, pour éviter les plantages !",
+    "num-alphago": "Dans la deuxième partie, AlphaGo a joué le fameux « coup 37 », si étrange que les commentateurs ont cru à une erreur. Selon ses calculs, un humain n'avait qu'une chance sur 10 000 de le jouer.",
+    "num-letsencrypt": "Avant Let's Encrypt, il fallait souvent payer pour avoir le petit cadenas HTTPS. Aujourd'hui, ses certificats gratuits protègent des centaines de millions de sites.",
+    "num-alphafold": "AlphaFold a prédit la forme de plus de 200 millions de protéines, presque toutes celles connues de la science. Ses créateurs ont reçu le prix Nobel de chimie en 2024.",
+    "num-chatgpt": "ChatGPT a atteint 100 millions d'utilisateurs en environ deux mois, un record à l'époque. « GPT » veut dire Generative Pre-trained Transformer.",
+    "num-sycamore": "Le processeur Sycamore fonctionne presque au zéro absolu, plus froid que l'espace ! Il a fait en 200 secondes un calcul estimé à 10 000 ans pour un superordinateur… estimation contestée depuis.",
+    "num-raspberry": "Le Raspberry Pi a été créé pour donner aux élèves l'envie de programmer. Il s'en est vendu plus de 60 millions, et certains sont même partis dans la Station spatiale internationale !",
+    "soc-yunus": "Muhammad Yunus a fait son tout premier prêt de sa poche : 27 dollars, partagés entre 42 femmes d'un village du Bangladesh.",
+    "soc-mpesa": "« Pesa » veut dire « argent » en swahili. Au Kenya, des millions de personnes paient avec leur téléphone… sans avoir de compte en banque !",
+    "soc-khan": "Tout a commencé quand Salman Khan a donné des cours de maths à distance à sa cousine Nadia. Ses vidéos sur YouTube sont devenues une école gratuite pour le monde entier.",
+    "soc-peste": "La peste bovine n'est que la deuxième maladie éradiquée par l'humanité, après la variole.",
+    "soc-pauvrete": "En 1990, plus d'un tiers de l'humanité vivait dans l'extrême pauvreté. En 2015, c'était moins d'une personne sur dix !",
+    "soc-osm": "Après le séisme d'Haïti en 2010, des milliers de bénévoles ont cartographié Port-au-Prince en quelques jours, depuis chez eux, avec des images satellites. Les secours utilisaient leurs cartes sur le terrain !",
+    "soc-enable": "Le réseau e-NABLE est né de la rencontre d'un menuisier sud-africain et d'un artiste américain. Une main imprimée en 3D peut coûter moins de 50 dollars, contre des milliers pour une prothèse classique.",
+    "futur-grippe": "Psst, une info du futur : ce vaccin vise des parties du virus qui ne changent presque jamais. Fini le vaccin à refaire chaque hiver !",
+    "futur-fusion": "Paraît-il que l'inauguration a été retardée d'une heure… parce que personne n'osait appuyer sur le bouton !",
+    "futur-lune": "Sur la base lunaire, la toute première chose cultivée sous le dôme, c'étaient des radis : ça pousse vite, même sur la Lune !",
+    "futur-mars": "Le voyage dure environ six mois. Pour garder leurs muscles, les astronautes ont fait du sport tous les jours… même dans la fusée !",
+    "futur-traduction": "La première phrase traduite en direct à l'ONU était, paraît-il, une blague. Pour une fois, toute la salle a ri en même temps !",
+    "futur-co2": "Une gigatonne de CO₂, c'est à peu près le poids de 3 000 Empire State Buildings ! Les usines la transforment en roche, sous terre.",
+    "futur-cerveau": "Un simple casque, aucune opération ! Et devine ce que les premiers utilisateurs ont fait ? Jouer aux jeux vidéo par la pensée, évidemment.",
+    "futur-batterie": "Avec un électrolyte solide, plus de liquide inflammable : ces batteries se rechargent plus vite et ne prennent pas feu.",
+    "futur-organe": "Le premier organe imprimé était un rein, fabriqué avec les propres cellules du patient : aucun risque de rejet !",
+    "espace-joconde": "Euh… attends. Elle n’était pas là hier. Je te jure que je n’y suis pour rien ! La vraie est au Louvre, derrière une vitre blindée. Alors celle-ci… elle sort d’où ? *regarde nerveusement autour de lui*"
+  },
+  "visitors": [
+    {
+      "name": "Margaux",
+      "role": "passionnée de médecine",
+      "skin": "casual_skirt",
+      "lines": [
+        "Il fait bon dans ce musée, on se croirait dans un cocon.",
+        "Je viens ici tous les mercredis. Enfin, quand j'y pense.",
+        "Tu as vu les bancs ? Parfaits pour une petite pause.",
+        "J'ai encore oublié où j'ai garé mon vélo…",
+        "Bonjour ! Belle journée pour apprendre des choses, non ?",
+        "Je crois que j'ai fait trois fois le tour du hall sans m'en rendre compte.",
+        "Tu sais où est la cafétéria ? Ah, il n'y en a pas… dommage.",
+        "Ce parquet a l'air tout neuf, j'adore ce genre de détail.",
+        "Le pingouin du hall me regarde bizarrement. Tu as remarqué ?",
+        "Les cartels sont si petits… il faut presque coller son nez dessus.",
+        "J'aime bien marcher lentement ici. Ça change de la vie de tous les jours.",
+        "Le vert de la salle Santé est apaisant. Je me demande qui a choisi les couleurs.",
+        "Si je pouvais emporter une œuvre chez moi, ce serait le vaccin à ARN. Enfin, une photo du vaccin.",
+        "Le premier vaccin de l'histoire, contre la variole, date de 1796. Edward Jenner s'est servi de la « vaccine » des vaches : « vaccin » vient du latin vacca, la vache !",
+        "Les vaccins à ARN messager de 2020 ont été mis au point en moins d'un an. Avant, il fallait souvent plus de dix ans.",
+        "Les ciseaux CRISPR ont permis le premier traitement approuvé contre la drépanocytose, fin 2023.",
+        "Les cellules souches iPS peuvent devenir presque n'importe quelle cellule du corps : neurones, cœur, peau…",
+        "L'hépatite C touche encore environ 50 millions de personnes dans le monde. L'OMS veut l'éliminer d'ici 2030.",
+        "Le paludisme se transmet par des moustiques, les anophèles. Et seules les femelles piquent !",
+        "Les CAR-T, ce sont les propres globules blancs du patient, modifiés en laboratoire pour reconnaître le cancer.",
+        "Le cœur artificiel Carmat pèse environ 900 grammes, à peu près trois fois un cœur humain.",
+        "Ebola doit son nom à une rivière du Congo, près de l'endroit où le virus a été identifié en 1976.",
+        "Autrefois, le VIH était presque toujours mortel. Aujourd'hui, une personne traitée peut vivre aussi longtemps que les autres.",
+        "Le génome humain compte environ trois milliards de « lettres ». Imprimé, il remplirait des centaines de gros livres !",
+        "Le premier vaccin contre le paludisme a été recommandé par l'OMS en 2021, pour les enfants d'Afrique.",
+        "Alexander Fleming a découvert la pénicilline en 1928 en rentrant de vacances : une moisissure avait poussé dans ses boîtes !"
+      ],
+      "hints": [
+        "J'ai vu un tableau qui n'avait rien à faire là. Mais vraiment rien. Je suis restée plantée devant cinq bonnes minutes.",
+        "Tu as fait toutes les salles ? Alors tu l'as vue, toi aussi, cette œuvre qui ne ressemble à aucune autre ? Dis-moi que je n'ai pas rêvé.",
+        "Je viens tous les mercredis. Je connais chaque cadre. Et aujourd'hui, il y en a un en trop.",
+        "Il y a une œuvre ici qui n'a aucun rapport avec les découvertes du musée. Aucun. Qui a bien pu la mettre là ?",
+        "J'ai demandé à un gardien. Il m'a regardée comme si j'étais folle. Pourtant elle est bien là, je l'ai vue.",
+        "Tout le musée parle de vaccins, de fusées, d'ordinateurs… et au milieu de ça, un portrait. Un simple portrait. Ça n'a aucun sens.",
+        "Ce tableau a l'air plus vieux que tout le reste du musée réuni. Comment il a atterri ici ?",
+        "La dame du tableau sourit. Pas beaucoup. Juste assez pour que je me demande ce qu'elle sait que je ne sais pas.",
+        "Si tu passes du côté des étoiles et des planètes, ouvre l'œil. Quelque chose ne colle pas.",
+        "J'ai cherché ce tableau dans le plan du musée. Il n'y figure nulle part.",
+        "Je n'arrive pas à me l'enlever de la tête. Ce visage, je suis sûre de l'avoir déjà vu quelque part… mais pas ici.",
+        "Tu crois que c'est une erreur du musée ? Ou une blague ? Moi, je penche pour une blague. Une très bonne blague.",
+        "Quand je suis passée devant, j'ai eu l'impression qu'elle me suivait des yeux. J'ai pressé le pas.",
+        "Si tu trouves pourquoi ce tableau est là, reviens me le dire. Ça me rendra folle sinon."
+      ]
+    },
+    {
+      "name": "Léon",
+      "role": "étudiant en ingénierie de l'énergie",
+      "skin": "utility_vest",
+      "lines": [
+        "Salut ! Je révise mes partiels ici, c'est plus calme que la bibliothèque.",
+        "Un musée avec un pingouin à l'accueil, j'avoue que je ne m'y attendais pas.",
+        "J'essaie de faire dix mille pas par jour. Le musée, ça compte, non ?",
+        "Tu as l'heure ? Mon téléphone n'a plus de batterie. L'ironie, pour un futur ingénieur énergie.",
+        "Ces lampes suspendues, je calcule leur consommation dans ma tête. Déformation professionnelle.",
+        "Je me suis assis sur le banc tout à l'heure : très confortable. Je recommande.",
+        "Mon prof nous a conseillé de venir. Pour une fois, il avait raison.",
+        "Ah, ça fait du bien de se dégourdir les jambes après une matinée de cours.",
+        "Tu crois qu'ils ont une boutique de souvenirs ? J'aimerais bien un mug.",
+        "Ma petite sœur dit que tout ce musée tiendrait dans un téléphone. Je ne suis pas d'accord.",
+        "Les autres visiteurs marchent tous à la même vitesse. C'est drôle, non ?",
+        "Je parle tout seul devant les tableaux. Ça aide à retenir.",
+        "La première éolienne à produire de l'électricité a été construite en 1887 en Écosse, par James Blyth, pour éclairer sa maison.",
+        "En une heure, le Soleil envoie sur Terre à peu près autant d'énergie que l'humanité en consomme en un an.",
+        "La première cellule solaire pratique a été présentée en 1954 par les laboratoires Bell. Rendement : environ 6 %.",
+        "L'accord de Paris vise à limiter le réchauffement bien en dessous de 2 °C, et si possible à 1,5 °C.",
+        "La fusion, c'est ce qui fait briller les étoiles : des noyaux légers qui s'assemblent en libérant énormément d'énergie.",
+        "Le trou de la couche d'ozone a été découvert en 1985 par des scientifiques britanniques en Antarctique.",
+        "Les voitures électriques existaient dès le XIXe siècle ! En 1899, « La Jamais contente » a dépassé les 100 km/h.",
+        "Les batteries sodium-ion supportent souvent mieux le froid que bien des batteries au lithium.",
+        "En mer, les éoliennes profitent de vents plus forts et plus réguliers qu'à terre.",
+        "Le parc éolien en mer de Saint-Nazaire, mis en service en 2022, a été le premier grand parc français.",
+        "ITER, en construction en Provence, doit devenir le plus grand réacteur expérimental de fusion du monde.",
+        "Les CFC qui abîmaient l'ozone servaient dans les frigos et les bombes aérosols.",
+        "Une seule éolienne moderne en mer peut alimenter des milliers de foyers.",
+        "« Électricité » vient du grec êlektron, l'ambre : une fois frottée, elle attire les petits objets."
+      ],
+      "hints": [
+        "J'ai pris un billet pour un musée des innovations, et je tombe sur une œuvre qui n'a strictement rien à voir. J'ai vérifié mon billet deux fois.",
+        "Il y a un tableau ici qui ne rentre dans aucune case. Pas de date récente, pas d'invention, rien. Je ne comprends pas.",
+        "Je fais les salles dans l'ordre depuis ce matin. Et là, d'un coup, une œuvre qui sort de nulle part. Tu l'as vue ?",
+        "Mon prof dit qu'une anomalie, c'est toujours le début d'une découverte. Alors je crois que je viens de découvrir quelque chose.",
+        "Ce tableau, il devrait être dans un tout autre genre de musée. Un musée très ancien. Très célèbre, même.",
+        "Personne ne s'arrête devant. Les gens passent à côté sans la voir. Moi, je n'ai vu qu'elle.",
+        "Elle n'a pas besoin d'électricité, pas besoin de batterie… Elle est là, elle sourit, et c'est tout. Bizarre, dans ce musée.",
+        "J'ai demandé au pingouin. Il m'a répondu trop vite que ce n'était pas lui. Personne ne lui avait rien demandé de tel.",
+        "Va faire un tour là où on parle d'étoiles. Tu verras tout de suite de quoi je parle. Enfin, si tu regardes bien.",
+        "Je me demande depuis combien de temps elle est accrochée là. Hier, je suis sûr qu'elle n'y était pas.",
+        "Une œuvre qui n'a rien à voir avec les autres, au milieu de toutes les autres. C'est presque une énigme.",
+        "J'ai pris une photo pour la montrer à ma sœur. Elle m'a dit : « Mais c'est pas possible, qu'est-ce qu'elle fait là ? » Exactement.",
+        "Tout ici raconte le futur. Elle, elle a l'air de venir du fin fond du passé.",
+        "Si quelqu'un a une explication rationnelle, je prends. Moi, je n'en ai aucune."
+      ]
+    },
+    {
+      "name": "Inès",
+      "role": "astronome amatrice",
+      "skin": "streetwear",
+      "lines": [
+        "Coucou ! Tu viens souvent ici ?",
+        "J'ai mal aux pieds, mais je veux tout voir.",
+        "Je prends des notes pour un exposé. Tu n'aurais pas un stylo ?",
+        "Le plafond du hall est vraiment haut. Ça donne le vertige.",
+        "J'adore le calme d'ici, on entendrait presque les tableaux respirer.",
+        "Je ne sais jamais par quelle salle commencer.",
+        "Les plantes sont en pot, mais elles ont l'air vraies, tu trouves pas ?",
+        "Je reviendrai demain, il y a trop de choses à voir.",
+        "La salle Espace est ma préférée : le bleu du mur fait penser au ciel la nuit.",
+        "Si je pouvais, j'irais sur Mars. Juste pour la photo.",
+        "J'ai l'impression que le pingouin connaît plein de secrets.",
+        "Tu crois qu'un jour il y aura un musée sur la Lune ?",
+        "Sur Mars, une journée dure 24 heures et 39 minutes. On l'appelle un « sol ».",
+        "Le télescope James Webb se trouve à environ 1,5 million de kilomètres de la Terre, au point de Lagrange L2.",
+        "Einstein avait prédit les ondes gravitationnelles en 1916, presque cent ans avant leur détection !",
+        "Le boson de Higgs a été découvert au CERN, près de Genève, dans un anneau souterrain de 27 kilomètres.",
+        "La comète de Rosetta, 67P, a été surnommée « le canard » à cause de sa forme !",
+        "Pluton est devenue une « planète naine » en 2006, neuf ans avant le survol de New Horizons.",
+        "Le trou noir photographié en 2019, M87*, pèse environ 6,5 milliards de fois la masse du Soleil.",
+        "Curiosity est grand comme une petite voiture et marche à l'énergie nucléaire, pas aux panneaux solaires.",
+        "L'air de Mars est si léger qu'Ingenuity devait faire tourner ses pales à environ 2 400 tours par minute pour voler.",
+        "La Station spatiale internationale est habitée sans interruption depuis novembre 2000.",
+        "Une fusée réutilisable, c'est comme ne pas jeter l'avion après chaque vol : ça coûte beaucoup moins cher.",
+        "La lumière du Soleil met environ huit minutes à nous parvenir.",
+        "James Webb observe surtout en infrarouge : il voit la chaleur des galaxies les plus lointaines.",
+        "Youri Gagarine, le premier humain dans l'espace, a fait le tour de la Terre en 108 minutes, en 1961."
+      ],
+      "hints": [
+        "Je connais la salle de l'espace par cœur. Aujourd'hui, il y avait un tableau que je n'avais jamais vu. Et il n'a rien à faire là.",
+        "Au milieu de mes planètes, il y a quelque chose qui ne devrait pas exister. Ça m'a coupé le souffle.",
+        "Toutes les images de ma salle viennent de télescopes ou de sondes. Sauf une. Celle-là a été peinte. Il y a très longtemps.",
+        "J'ai vu une étoile filante une fois, c'était moins surprenant que ce que j'ai vu ce matin sur un mur.",
+        "Elle n'est ni une galaxie, ni une nébuleuse, ni une planète. C'est un visage. Qui sourit. Au milieu de l'espace.",
+        "J'ai demandé aux autres visiteurs s'ils l'avaient remarquée. La moitié ne l'avaient même pas vue. L'autre moitié n'en revient pas.",
+        "Ce tableau n'a rien à voir avec l'exposition. C'est comme une étoile qui tournerait à l'envers.",
+        "Je suis restée longtemps devant. Plus je la regardais, plus j'avais l'impression qu'elle se moquait gentiment de moi.",
+        "Ce visage… je l'ai déjà vu. Sur des cartes postales, des tasses, des affiches. Mais jamais dans un musée comme celui-ci.",
+        "J'ai regardé le cartel. La date ne correspond à rien. Le musée commence en 2006, et elle, elle est d'une autre ère.",
+        "Si tu aimes les mystères, va dans ma salle préférée et cherche ce qui ne va pas. Ce ne sera pas long.",
+        "Tux m'a dit « Ah bon ? » quand je lui en ai parlé. Mais ses yeux disaient autre chose.",
+        "Tu sais ce qui est le plus étrange ? Elle a l'air parfaitement à l'aise, comme si c'était nous qui n'avions rien à faire là.",
+        "J'ai noté sa position dans mon carnet d'observation. Comme un objet céleste non identifié."
+      ]
+    },
+    {
+      "name": "Bastien",
+      "role": "fan d'informatique",
+      "skin": "flannel",
+      "lines": [
+        "Salut ! Il manque juste un Wi-Fi gratuit à ce musée, non ?",
+        "J'ai faim. Je pense beaucoup trop aux pizzas.",
+        "On fait la course jusqu'à la salle suivante ? Non ? D'accord.",
+        "Je suis venu pour une salle, je suis resté pour toutes.",
+        "Il y a un écho sympa dans le hall. Essaie de taper dans tes mains.",
+        "Je crois que j'ai pris 200 photos aujourd'hui.",
+        "Ça fait trois heures que je suis là. Le temps file.",
+        "Parfois, j'ai l'impression de tourner en boucle dans ce musée. Bizarre, non ?",
+        "Ces cadres dorés sont superbes, mais moi j'aurais mis des écrans.",
+        "Le pingouin du hall me rappelle un logiciel que j'utilise tous les jours.",
+        "Je compte les tableaux. J'en suis à 37. Ou 38.",
+        "Si ce musée était un jeu vidéo, je chercherais des passages secrets derrière les murs.",
+        "Le tout premier iPhone n'avait pas de boutique d'applications : l'App Store n'est arrivé qu'en 2008.",
+        "Au go, il y a plus de positions possibles que d'atomes dans l'univers observable. C'est pour ça qu'AlphaGo a tant impressionné.",
+        "Le premier Raspberry Pi coûtait environ 35 dollars, à peine le prix d'un livre.",
+        "Le premier « bug » informatique officiel était un vrai papillon de nuit, coincé dans un ordinateur en 1947 !",
+        "Le mot « robot » vient d'une pièce de théâtre tchèque de 1920 : « robota », c'est le travail forcé.",
+        "En 2012, AlexNet a fait tomber le taux d'erreur en reconnaissance d'images d'environ 26 % à 15 %, d'un seul coup.",
+        "Le petit cadenas HTTPS chiffre les échanges avec le site : personne ne peut lire ce qui passe au milieu.",
+        "Un ordinateur quantique utilise des qubits, qui peuvent être un mélange de 0 et de 1 à la fois.",
+        "AlphaFold a résolu en quelques années un problème sur lequel les biologistes butaient depuis cinquante ans.",
+        "Le premier site web, créé par Tim Berners-Lee au CERN, est toujours en ligne !",
+        "Le premier SMS de l'histoire, envoyé en 1992, disait simplement « Merry Christmas ».",
+        "Les grands modèles de langage apprennent en devinant le mot suivant, des milliards de fois.",
+        "Un bug logiciel peut coûter cher : en 1996, le premier vol d'Ariane 5 a explosé à cause d'une erreur de programme.",
+        "Ada Lovelace a écrit ce qu'on considère comme le premier programme informatique, vers 1843."
+      ],
+      "hints": [
+        "Bug détecté : il y a une œuvre dans ce musée qui n'a rien à voir avec les autres. Personne ne sait qui l'a ajoutée.",
+        "Tout ici est rangé par époque et par thème. Sauf un tableau. Il est complètement hors sujet. Ça me rend dingue.",
+        "J'ai cru qu'il y avait une erreur d'affichage. J'ai cligné des yeux. Elle était toujours là.",
+        "Tu as remarqué l'œuvre qui ne correspond à aucune catégorie ? Comme un fichier qu'on aurait glissé dans le mauvais dossier.",
+        "Ce tableau n'a pas de version, pas de date de mise à jour, pas de lien avec le reste. Il est juste… là.",
+        "J'ai fait le tour deux fois pour être sûr. C'est la seule œuvre du musée qui n'a rien inventé.",
+        "Je parie que c'est un easter egg. Mais je n'arrive pas à savoir ce qu'il faut en faire.",
+        "Elle sourit, mais à peine. Comme quelqu'un qui connaît le code de triche et qui ne veut pas te le donner.",
+        "Si tu passes par la salle des fusées et des planètes, cherche l'intrus. Tu ne peux pas le rater. Enfin, si, en fait, beaucoup le ratent.",
+        "Ce visage, je suis sûr qu'il est super connu. Mais dans un musée de 2006 à 2046 ? Impossible.",
+        "J'ai demandé au pingouin d'où sortait ce tableau. Il a fait semblant de bugger.",
+        "Il a l'air vieux. Pas « années 2000 » vieux. Vieux vieux. Genre plusieurs siècles.",
+        "J'ai envie d'ouvrir un ticket : « Œuvre non conforme détectée, origine inconnue ». Mais à qui je l'envoie ?",
+        "Tant que je n'aurai pas compris pourquoi elle est là, je ne quitte pas ce musée."
+      ]
+    },
+    {
+      "name": "Yasmine",
+      "role": "bénévole dans une association",
+      "skin": "artist_overall",
+      "lines": [
+        "Bonjour ! Tu as un coup de cœur, toi, dans ce musée ?",
+        "Je suis venue avec ma sœur, mais je l'ai perdue quelque part.",
+        "J'aime bien lire les cartels à voix basse.",
+        "On devrait tous visiter un musée au moins une fois par mois.",
+        "Il y a du monde aujourd'hui, c'est chouette.",
+        "Je cherche la sortie depuis dix minutes. Ou l'entrée, je ne sais plus.",
+        "Chaque salle a sa couleur, ça aide à se repérer.",
+        "Je fais une pause, mes jambes réclament un banc.",
+        "Ce que je préfère, ce sont les inventions qui aident tout le monde, pas seulement quelques-uns.",
+        "Le pingouin, c'est la mascotte ? Il a une bonne tête.",
+        "Tu as vu la salle Le Futur ? Elle est sombre, mais j'adore les néons.",
+        "Je me demande à quoi ressemblera ce musée dans vingt ans.",
+        "La Khan Academy propose ses cours gratuitement, dans des dizaines de langues.",
+        "Avec M-Pesa, on envoie de l'argent par simple SMS, même avec un vieux téléphone sans Internet.",
+        "Wikipédia, lancée en 2001, compte aujourd'hui des dizaines de millions d'articles dans plus de 300 langues.",
+        "OpenStreetMap, c'est une carte du monde faite par des bénévoles, un peu comme Wikipédia mais pour les rues.",
+        "Pendant des siècles, la peste bovine a décimé les troupeaux et provoqué des famines.",
+        "Le microcrédit a surtout été accordé à des femmes, qui remboursaient très bien leurs prêts.",
+        "Une main imprimée en 3D se fabrique en quelques heures et peut être refaite quand l'enfant grandit.",
+        "Muhammad Yunus et la Grameen Bank ont reçu ensemble le prix Nobel de la paix en 2006.",
+        "En 1820, environ 12 % des humains savaient lire et écrire. Aujourd'hui, c'est plus de 85 % !",
+        "L'espérance de vie dans le monde a plus que doublé depuis 1900.",
+        "La Croix-Rouge est née de l'idée d'Henry Dunant, bouleversé par la bataille de Solférino en 1859.",
+        "Depuis 2007 environ, plus de la moitié de l'humanité vit en ville. Une première dans l'histoire.",
+        "Les cartes faites par des bénévoles servent aussi à préparer les campagnes de vaccination.",
+        "Jonas Salk n'a pas breveté son vaccin contre la polio. « Peut-on breveter le Soleil ? », avait-il répondu."
+      ],
+      "hints": [
+        "Je fais visiter le musée à des groupes depuis des mois. Ce matin, je suis tombée sur un tableau que je n'avais jamais présenté. Il n'a rien à faire ici.",
+        "Il y a une œuvre qui détonne complètement. Toutes les autres racontent comment on a aidé les gens. Elle, elle ne raconte rien de tout ça.",
+        "J'ai demandé aux autres bénévoles. Personne ne l'a accrochée. Personne ne sait d'où elle vient.",
+        "Tu as vu ce tableau perdu au milieu des autres ? On dirait une invitée qui s'est trompée de fête.",
+        "Elle a l'air si calme, si sûre d'elle… alors qu'elle est à des siècles de chez elle.",
+        "Un enfant m'a demandé ce qu'elle faisait là. Je n'ai pas su quoi lui répondre. C'est bien la première fois.",
+        "J'ai cherché son nom dans la liste des œuvres. Elle n'y est pas. Comme si elle n'existait pas officiellement.",
+        "Va jeter un œil du côté des étoiles. Tu comprendras pourquoi tout le monde chuchote.",
+        "Ce sourire… J'ai l'impression qu'il a fait le tour du monde avant d'arriver ici.",
+        "Elle a l'air tellement ancienne. Plus ancienne que tout ce qu'on expose ici, et de loin.",
+        "Tux m'a dit « je n'y suis pour rien » avant même que je lui pose la question. Tu ne trouves pas ça louche ?",
+        "Je me demande si quelque part, dans un autre musée, il y a un mur vide et des gens qui la cherchent partout.",
+        "C'est la seule œuvre devant laquelle les visiteurs s'arrêtent sans savoir pourquoi.",
+        "Si tu la trouves, regarde-la bien. Et dis-moi si toi aussi, tu as l'impression qu'elle te regarde."
+      ]
+    },
+    {
+      "name": "Gaspard",
+      "role": "rêveur du futur",
+      "skin": "sporty",
+      "lines": [
+        "Salut ! Tu as vu ? Il y a même des œuvres qui viennent du futur.",
+        "J'ai trouvé une pièce par terre. Ça porte bonheur, non ?",
+        "Je marche au hasard. C'est comme ça qu'on découvre les meilleures choses.",
+        "Certaines salles sont un peu sombres, mais c'est joli.",
+        "J'ai vu un visiteur faire trois fois le même tour. Moi aussi, peut-être.",
+        "D'habitude les musées sentent la poussière. Celui-là sent le neuf.",
+        "Tu restes longtemps ? Moi, j'ai tout mon temps.",
+        "Le silence d'un musée, c'est reposant.",
+        "Les œuvres du futur me donnent envie de vivre en 2046.",
+        "Si je pouvais voyager dans le temps, j'irais voir l'inauguration de la base lunaire.",
+        "Le pingouin du hall a l'air de préparer un mauvais coup… non ?",
+        "Tu crois qu'on aura des voitures volantes un jour ? Moi, j'y crois encore.",
+        "Des chercheurs impriment déjà en 3D de petits morceaux de tissus vivants, comme de la peau ou du cartilage.",
+        "La première démonstration de traduction automatique date de 1954 : un ordinateur d'IBM traduisait une soixantaine de phrases du russe vers l'anglais.",
+        "Les batteries à l'état solide promettent plus d'autonomie et moins de risques d'incendie.",
+        "Des interfaces cerveau-machine ont déjà permis à des personnes paralysées d'écrire du texte par la pensée.",
+        "Sur la Lune, la gravité est environ six fois plus faible que sur Terre : on y saute bien plus haut !",
+        "Douze astronautes ont marché sur la Lune, tous entre 1969 et 1972.",
+        "En Islande, l'usine Orca capture déjà du CO₂ dans l'air pour le changer en roche sous terre.",
+        "Un départ pour Mars n'est vraiment pratique que tous les 26 mois environ, quand les planètes sont bien placées.",
+        "Le vaccin contre la grippe est à refaire chaque année parce que le virus change sans arrêt.",
+        "Le Soleil fusionne environ 600 millions de tonnes d'hydrogène chaque seconde.",
+        "En 1865, Jules Verne imaginait un voyage vers la Lune parti de Floride… comme Apollo, un siècle plus tard !",
+        "Le mot « ordinateur » a été inventé en 1955 par un professeur de lettres, à la demande d'IBM France.",
+        "Dans la Station spatiale, les astronautes cultivent de la salade, et ils l'ont déjà goûtée.",
+        "Des vessies cultivées en laboratoire ont été greffées à des patients dès les années 2000."
+      ],
+      "hints": [
+        "Une anomalie ! J'ai vu un tableau qui n'a rien à faire dans ce musée. Il vient d'une autre époque, j'en suis sûr.",
+        "Je suis venu voir le futur. Et au milieu du futur, il y a… un morceau de passé. Un très vieux morceau de passé.",
+        "Tu crois aux voyages dans le temps ? Moi, depuis ce matin, j'y crois. J'ai vu la preuve accrochée à un mur.",
+        "Tout ici va de 2006 à 2046. Sauf une œuvre. Elle a des siècles d'avance… dans l'autre sens.",
+        "Quelqu'un a dû se tromper de destination temporelle et l'a laissée là en repartant. C'est ma théorie.",
+        "Elle sourit comme quelqu'un qui connaît déjà la fin de l'histoire. Ça m'a donné des frissons.",
+        "Ce visage, je l'ai vu dans des livres, sur des affiches… mais certainement pas au milieu des inventions du XXIe siècle.",
+        "Personne ne sait qui l'a accrochée. Personne ne l'a vue arriver. Elle est juste apparue.",
+        "Va du côté où l'on rêve d'étoiles et de planètes. L'anomalie t'attend.",
+        "J'ai cherché un lien avec le futur. Une machine, un écran, n'importe quoi. Rien. Elle n'a aucun rapport avec l'exposition.",
+        "Si elle a voyagé jusqu'ici, quelqu'un dans le passé doit être en train de paniquer devant un mur vide.",
+        "Les mascottes savent toujours tout sur les anomalies. Mais Tux fait semblant de ne pas comprendre quand j'en parle.",
+        "Je suis resté devant tellement longtemps que j'ai oublié l'heure. Elle a cet effet-là.",
+        "C'est la plus belle découverte de ma visite. Et ce n'est même pas une invention."
+      ]
+    },
+    {
+      "name": "Chloé",
+      "role": "graphiste et skateuse",
+      "skin": "skater",
+      "lines": [
+        "Salut ! J'ai laissé ma planche au vestiaire, ils n'acceptent pas les skates dans les salles.",
+        "J'adore les couleurs des murs ici. Chaque salle a son accent, c'est malin.",
+        "Je viens chercher l'inspiration pour une affiche. Pour l'instant, je regarde surtout les cadres.",
+        "Tu as remarqué ? Les tableaux sont tous éclairés par un spot. Très théâtral.",
+        "Je dessine dans mon carnet entre deux salles. Ne regarde pas, c'est un brouillon.",
+        "Le parquet est tellement lisse qu'on pourrait y faire un ollie. Je dis ça, je dis rien.",
+        "Le pingouin du hall a un style incroyable. Je vais le dessiner.",
+        "Je fais toujours le tour d'un musée dans le sens inverse. Moins de monde.",
+        "Il me faudrait un deuxième carnet. Et un troisième café.",
+        "Les cadres dorés, c'est classique, mais ça marche à tous les coups.",
+        "J'aime bien les musées en semaine. On entend ses propres pas.",
+        "Si tu croises quelqu'un avec un bonnet jaune, c'est mon cousin. Dis-lui que je suis là.",
+        "Le premier musée ouvert au public en Europe est souvent attribué à l'Ashmolean d'Oxford, en 1683.",
+        "Le Louvre est devenu un musée en 1793, pendant la Révolution française.",
+        "La Joconde a été volée en 1911 et n'a été retrouvée que deux ans plus tard, à Florence.",
+        "Le premier smartphone avec un vrai grand écran tactile multipoint a popularisé le geste du pincement pour zoomer en 2007.",
+        "Le format d'image PNG a été créé dans les années 1990 comme alternative libre au GIF.",
+        "Wikimedia Commons rassemble des dizaines de millions de fichiers libres, dont les photos de ce musée.",
+        "Le skateboard a fait son entrée aux Jeux olympiques à Tokyo, en 2021.",
+        "La couleur la plus noire jamais fabriquée absorbe plus de 99,9 % de la lumière.",
+        "Les licences Creative Commons ont été lancées en 2002 pour partager des œuvres plus facilement.",
+        "Le bleu outremer était autrefois plus cher que l'or : on le tirait du lapis-lazuli.",
+        "Les premières photos de trous noirs, en 2019 et 2022, sont en réalité des images reconstruites à partir de radiotélescopes du monde entier.",
+        "Le Centre Pompidou a ses tuyaux à l'extérieur, peints de couleurs différentes selon leur fonction.",
+        "Les émojis sont entrés dans la norme Unicode en 2010. Ici, il n'y en a aucun, c'est reposant.",
+        "Un bon graphiste copie, un grand graphiste… cite ses sources. Comme ce musée."
+      ],
+      "hints": [
+        "J'ai vu un tableau qui n'a absolument rien à faire là. En graphisme, on appellerait ça une énorme faute de mise en page.",
+        "Je suis venue chercher l'inspiration dans un musée des innovations. Je suis tombée sur un chef-d'œuvre qui n'a rien à voir. J'en tremble encore.",
+        "Tout le musée a un style cohérent. Photos, maquettes, écrans. Et puis il y a elle. Elle n'a rien à faire dans ce décor.",
+        "Ce n'est pas une photo. C'est de la vraie peinture, ancienne, très ancienne. Je reconnais ce genre de touche entre mille.",
+        "J'ai essayé de la dessiner dans mon carnet. Impossible de refaire son sourire. Je crois que personne n'a jamais réussi.",
+        "Les gens passent devant sans comprendre. Moi, j'ai eu un choc. C'est comme croiser une star dans un supermarché.",
+        "Ce visage, je le connais. Tout le monde le connaît. Mais qu'est-ce qu'il fait au milieu des fusées ?",
+        "Elle devrait être derrière une vitre blindée, entourée de milliers de touristes. Pas ici, toute seule, à côté d'une photo de planète.",
+        "Si tu passes par la salle où l'on parle d'espace, cherche ce qui détonne. Ça saute aux yeux. Enfin, pour moi.",
+        "Je suis restée devant si longtemps qu'un gardien m'a demandé si tout allait bien.",
+        "Personne n'arrive à me dire qui l'a accrochée. Même le pingouin a fait semblant de ne pas voir de quoi je parlais.",
+        "Elle a l'air de dire : « Oui, je sais, je ne suis pas à ma place. Et alors ? »",
+        "Si c'est une copie, c'est la meilleure que j'aie jamais vue. Si c'est l'originale… alors on a un très, très gros problème.",
+        "Va la voir. Vraiment. C'est l'œuvre la plus incroyable du musée, et elle n'a même pas le droit d'y être."
+      ]
+    },
+    {
+      "name": "Hugo",
+      "role": "collégien en sortie scolaire",
+      "skin": "winter",
+      "lines": [
+        "Salut ! Ne dis pas à ma prof que je me suis éloigné du groupe.",
+        "On doit remplir un questionnaire sur le musée. Tu connais la réponse à la question 7 ?",
+        "C'est la première fois que je viens dans un musée sans m'ennuyer.",
+        "Tu as vu le pingouin ? Je crois qu'il me regarde bizarrement.",
+        "J'ai faim. Il y a une cafétéria quelque part ?",
+        "Mon pote dit que les tableaux bougent la nuit. Je ne le crois pas. Enfin… pas trop.",
+        "J'ai compté les bancs du musée. Ne me demande pas pourquoi.",
+        "Plus tard, je veux inventer un truc qui finira dans la salle du futur.",
+        "Ce musée, c'est comme un jeu vidéo, mais en vrai.",
+        "Je cours dans les couloirs quand personne ne regarde. Chut.",
+        "Ma prof a dit qu'on a encore une heure. C'est long, une heure ?",
+        "Si je pose une question au pingouin, il répond vraiment ?",
+        "Le premier iPhone est sorti en 2007. Mes parents disent que c'était il y a une éternité.",
+        "Curiosity, le robot sur Mars, s'est chanté « Joyeux anniversaire » tout seul en 2013.",
+        "Un ordinateur quantique ne fonctionne pas avec des 0 et des 1 classiques, mais avec des qubits.",
+        "La Station spatiale internationale fait le tour de la Terre en environ 90 minutes.",
+        "Les astronautes de l'ISS voient environ seize levers de soleil par jour.",
+        "Le génome humain compte environ trois milliards de paires de bases.",
+        "Le premier site web a été mis en ligne au CERN en 1991. Il existe encore !",
+        "Une fusée réutilisable, ça veut dire qu'elle revient se poser toute seule. Trop fort.",
+        "Le télescope James Webb a un miroir de 6,5 mètres fait de 18 hexagones dorés.",
+        "Les abeilles reconnaissent les visages humains. Enfin, à peu près.",
+        "Un éclair est environ cinq fois plus chaud que la surface du Soleil.",
+        "Il y a plus d'arbres sur Terre que d'étoiles dans la Voie lactée.",
+        "La Lune s'éloigne de la Terre d'environ quatre centimètres par an.",
+        "J'ai appris tout ça pour le questionnaire. Bon, surtout le truc sur Mars."
+      ],
+      "hints": [
+        "J'ai vu un tableau qui avait trop rien à faire là ! Je l'ai dit à ma prof, elle m'a pas cru.",
+        "Dans tout le musée, c'est que des fusées, des robots et des ordis. Et là, paf, une dame peinte. Genre, aucun rapport.",
+        "Mon pote et moi, on s'est arrêtés net devant. On s'est regardés. « Qu'est-ce qu'elle fait là, elle ? »",
+        "Elle est même pas dans le questionnaire de la sortie. Pourtant c'est le truc le plus bizarre du musée.",
+        "J'ai l'impression de l'avoir déjà vue dans mon livre d'histoire. Mais pas du tout au chapitre sur le futur.",
+        "Elle me regardait ! Je me suis décalé, elle me regardait encore. Trop flippant.",
+        "Elle sourit un tout petit peu, comme si elle savait un secret. Ça m'énerve, je veux savoir.",
+        "J'ai demandé au pingouin si c'était lui qui l'avait mise là. Il a fait « non non non » vachement trop vite.",
+        "Va voir du côté des planètes et des étoiles. Il y a un truc qui va pas. Tu vas voir.",
+        "Elle a l'air hyper vieille. Genre plus vieille que mes grands-parents, et même que leurs grands-parents.",
+        "Personne sait qui l'a accrochée. C'est un mystère. Un vrai, comme dans les films.",
+        "Si je trouve qui a mis ce tableau là, je suis sûr d'avoir une super note.",
+        "Ma prof a dit que tout dans le musée avait un rapport avec le progrès. Alors elle, c'est quoi ?",
+        "C'est forcément un piège. Ou un code secret. Je vais trouver."
+      ]
+    }
+  ],
+  "hintChance": 0.5
+}

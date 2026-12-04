@@ -1,0 +1,309 @@
+[
+  {
+    "id": "entree",
+    "slug": "entree",
+    "name": "Hall d'entrée",
+    "theme": "Accueil",
+    "accentColor": "#2b4c7e",
+    "accentWall": "W",
+    "position": {
+      "x": 0,
+      "z": 20
+    },
+    "size": {
+      "w": 12,
+      "d": 10,
+      "h": 5
+    },
+    "doors": [
+      {
+        "wall": "N",
+        "offset": 0,
+        "width": 4,
+        "to": "hall"
+      },
+      {
+        "wall": "S",
+        "offset": 0,
+        "width": 3.2,
+        "to": null
+      }
+    ],
+    "features": [
+      "welcome-sign",
+      "reception-desk",
+      "museum-map",
+      "plants"
+    ]
+  },
+  {
+    "id": "hall",
+    "slug": "grand-hall",
+    "name": "Grand hall",
+    "theme": "Les grandes étapes",
+    "accentColor": "#8c6d3f",
+    "accentWall": "N",
+    "position": {
+      "x": 0,
+      "z": 0
+    },
+    "size": {
+      "w": 16,
+      "d": 30,
+      "h": 7
+    },
+    "doors": [
+      {
+        "wall": "S",
+        "offset": 0,
+        "width": 4,
+        "to": "entree"
+      },
+      {
+        "wall": "W",
+        "offset": -7.5,
+        "width": 4,
+        "to": "sante"
+      },
+      {
+        "wall": "W",
+        "offset": 7.5,
+        "width": 4,
+        "to": "espace"
+      },
+      {
+        "wall": "E",
+        "offset": -7.5,
+        "width": 4,
+        "to": "energie"
+      },
+      {
+        "wall": "E",
+        "offset": 7.5,
+        "width": 4,
+        "to": "numerique"
+      },
+      {
+        "wall": "N",
+        "offset": -2,
+        "width": 4,
+        "to": "societe"
+      }
+    ],
+    "features": [
+      "benches",
+      "plants"
+    ]
+  },
+  {
+    "id": "sante",
+    "slug": "sante-medecine",
+    "name": "Santé & Médecine",
+    "theme": "Soigner mieux, soigner tous",
+    "accentColor": "#2e8b57",
+    "accentWall": "W",
+    "position": {
+      "x": -16,
+      "z": -7.5
+    },
+    "size": {
+      "w": 16,
+      "d": 15,
+      "h": 4.5
+    },
+    "doors": [
+      {
+        "wall": "E",
+        "offset": 0,
+        "width": 4,
+        "to": "hall"
+      },
+      {
+        "wall": "S",
+        "offset": 0,
+        "width": 3,
+        "to": "espace"
+      }
+    ],
+    "features": [
+      "plants"
+    ]
+  },
+  {
+    "id": "espace",
+    "slug": "espace-astronomie",
+    "name": "Espace & Astronomie",
+    "theme": "Regarder plus loin",
+    "accentColor": "#3b3f9e",
+    "accentWall": "S",
+    "position": {
+      "x": -16,
+      "z": 7.5
+    },
+    "size": {
+      "w": 16,
+      "d": 15,
+      "h": 5
+    },
+    "doors": [
+      {
+        "wall": "E",
+        "offset": 0,
+        "width": 4,
+        "to": "hall"
+      },
+      {
+        "wall": "N",
+        "offset": 0,
+        "width": 3,
+        "to": "sante"
+      }
+    ],
+    "features": [
+      "plants"
+    ]
+  },
+  {
+    "id": "energie",
+    "slug": "energie-climat",
+    "name": "Énergie & Climat",
+    "theme": "Une planète vivable",
+    "accentColor": "#c27c0e",
+    "accentWall": "E",
+    "position": {
+      "x": 15,
+      "z": -7.5
+    },
+    "size": {
+      "w": 14,
+      "d": 15,
+      "h": 4.5
+    },
+    "doors": [
+      {
+        "wall": "W",
+        "offset": 0,
+        "width": 4,
+        "to": "hall"
+      },
+      {
+        "wall": "S",
+        "offset": 0,
+        "width": 3,
+        "to": "numerique"
+      },
+      {
+        "wall": "N",
+        "offset": 0,
+        "width": 3,
+        "to": "futur"
+      }
+    ],
+    "features": [
+      "plants"
+    ]
+  },
+  {
+    "id": "numerique",
+    "slug": "numerique-ia",
+    "name": "Numérique & IA",
+    "theme": "Le monde connecté",
+    "accentColor": "#0f7c8c",
+    "accentWall": "E",
+    "position": {
+      "x": 16,
+      "z": 7.5
+    },
+    "size": {
+      "w": 16,
+      "d": 15,
+      "h": 4.5
+    },
+    "doors": [
+      {
+        "wall": "W",
+        "offset": 0,
+        "width": 4,
+        "to": "hall"
+      },
+      {
+        "wall": "N",
+        "offset": -1,
+        "width": 3,
+        "to": "energie"
+      }
+    ],
+    "features": [
+      "plants"
+    ]
+  },
+  {
+    "id": "societe",
+    "slug": "societe-solidarite",
+    "name": "Société & Solidarité",
+    "theme": "Ensemble",
+    "accentColor": "#b23a48",
+    "accentWall": "N",
+    "position": {
+      "x": -2,
+      "z": -21
+    },
+    "size": {
+      "w": 12,
+      "d": 12,
+      "h": 4.5
+    },
+    "doors": [
+      {
+        "wall": "S",
+        "offset": 0,
+        "width": 4,
+        "to": "hall"
+      },
+      {
+        "wall": "E",
+        "offset": 0,
+        "width": 3,
+        "to": "futur"
+      }
+    ],
+    "features": [
+      "plants"
+    ]
+  },
+  {
+    "id": "futur",
+    "slug": "le-futur",
+    "name": "Le Futur (2026 – 2046)",
+    "theme": "Vu dans le futur",
+    "accentColor": "#c13cff",
+    "accentWall": "N",
+    "position": {
+      "x": 12,
+      "z": -21
+    },
+    "size": {
+      "w": 16,
+      "d": 12,
+      "h": 5
+    },
+    "doors": [
+      {
+        "wall": "W",
+        "offset": 0,
+        "width": 3,
+        "to": "societe"
+      },
+      {
+        "wall": "S",
+        "offset": 3,
+        "width": 3,
+        "to": "energie"
+      }
+    ],
+    "features": [
+      "neon",
+      "dark"
+    ]
+  }
+]
