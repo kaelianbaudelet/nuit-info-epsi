@@ -1,0 +1,19 @@
+services:
+  api:
+    build: { context: ., target: api }
+    environment:
+      PORT: 3333
+      CORS_ORIGIN: http://localhost:${WEB_PORT:-8090}
+      DB_PATH: /data/musee.db
+    volumes:
+      - musee-db:/data # comptes et scores (SQLite) conservés entre deux lancements
+    restart: unless-stopped
+
+  web:
+    build: { context: ., target: web }
+    ports: ["${WEB_PORT:-8090}:80"]
+    depends_on: [api]
+    restart: unless-stopped
+
+volumes:
+  musee-db:
